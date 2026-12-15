@@ -240,6 +240,8 @@ section[id] { scroll-margin-top: 64px; }
 .marquee-track .white { filter: brightness(0) invert(1); }
 .marquee-track .apptronik { width: 240px; }
 .marquee-track .amd { width: 64px; }
+/* Sponsor shown by name until its logo file is added */
+.marquee-track .logo-name { font-size: 30px; font-weight: 800; font-stretch: var(--wide); letter-spacing: -.01em; line-height: 1; white-space: nowrap; }
 .marquee-track .misumi { width: 200px; filter: grayscale(1) invert(1); mix-blend-mode: screen; }
 .marquee-track .ansys { width: 80px; }
 .marquee-track .argon { width: 84px; mix-blend-mode: screen; }
@@ -365,6 +367,7 @@ section[id] { scroll-margin-top: 64px; }
 .logo-cell .white { filter: brightness(0) invert(1); }
 .logo-cell .apptronik { width: min(70%, 480px); }
 .logo-cell .amd { width: min(30%, 96px); }
+.logo-cell .logo-name { font-size: clamp(30px, 3vw, 44px); font-weight: 800; font-stretch: var(--wide); letter-spacing: -.01em; line-height: 1; white-space: nowrap; }
 .logo-cell .misumi { width: min(86%, 300px); filter: grayscale(1) invert(1); mix-blend-mode: screen; }
 .logo-cell .ansys { width: min(42%, 128px); }
 .logo-cell .argon { width: min(70%, 124px); mix-blend-mode: screen; }
